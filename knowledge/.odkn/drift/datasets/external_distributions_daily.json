@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T03:21:03Z",
+  "checked_at": "2026-12-27T13:28:12Z",
   "concept_id": "datasets/external_distributions_daily",
   "distributions": [
     {
@@ -9,11 +9,11 @@
           "end": "2026-12-27",
           "start": "2026-12-06"
         },
-        "profiled_at": "2026-12-27T03:21:03Z",
+        "profiled_at": "2026-12-27T13:28:12Z",
         "row_count": 40
       },
       "target_ref": "datasets/external_distributions_daily.csv",
-      "target_sha256": "497068d0a5fb10e207d414ae6f74fed2ddc9c999df1e4bd635eb617913eb4f0e"
+      "target_sha256": "4b30d173405af8d6fc7a7480d99add778800d265ec9380a5189ff0857d7cb89e"
     }
   ],
   "evidence_class": "observed_attestation",

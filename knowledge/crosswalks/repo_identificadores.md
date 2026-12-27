@@ -32,7 +32,7 @@ x-odkn:
     standard: tableschema/2.0
   distributions:
   - path: /crosswalks/repo_identificadores.csv
-    sha256: a840e9ca198f56f35518e8a55c4e21faf804c8d0f80a54de07331cd9bc53f52e
+    sha256: f4f83217dfe3ff5ac3d2ab1b1a62afe967435bf8aa1d34be14f8c12e35500b4c
     media_type: text/csv
   lineage:
   - relation: prov:used

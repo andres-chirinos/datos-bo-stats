@@ -40,7 +40,7 @@ x-odkn:
     standard: tableschema/2.0
   distributions:
   - path: /datasets/repo_metrics_snapshots.csv
-    sha256: b9dc067e2ae57117f50dd7e2e369d46659138211b1839c6053a3f476eb5e5d6c
+    sha256: 9bb1b2924146f1216f076f697d8654488631a29dd711b76de1d46f0a51805891
     media_type: text/csv
   relations:
   - predicate: dct:spatial

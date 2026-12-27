@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-27T03:21:03Z",
+  "checked_at": "2026-12-27T13:28:12Z",
   "concept_id": "crosswalks/repo_identificadores",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 2292,
+        "byte_size": 2372,
         "checks": [
           {
             "affected_count": 0,
@@ -13,11 +13,11 @@
             "status": "pass"
           }
         ],
-        "profiled_at": "2026-12-27T03:21:03Z",
-        "row_count": 30
+        "profiled_at": "2026-12-27T13:28:12Z",
+        "row_count": 31
       },
       "target_ref": "crosswalks/repo_identificadores.csv",
-      "target_sha256": "a840e9ca198f56f35518e8a55c4e21faf804c8d0f80a54de07331cd9bc53f52e"
+      "target_sha256": "f4f83217dfe3ff5ac3d2ab1b1a62afe967435bf8aa1d34be14f8c12e35500b4c"
     }
   ],
   "evidence_class": "observed_attestation",

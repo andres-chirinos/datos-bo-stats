@@ -37,7 +37,7 @@ x-odkn:
     standard: tableschema/2.0
   distributions:
   - path: /datasets/traffic_daily.csv
-    sha256: bd0ef43f2415856da4d62006f3f8c539135a0c31bf4eeb77b0bb38d935e125c9
+    sha256: d5ce4f78210147506d016d43218edd8a024e0d9f5619b628e3cc9fcb757bcd91
     media_type: text/csv
   relations:
   - predicate: dct:spatial

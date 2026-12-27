@@ -40,7 +40,7 @@ x-odkn:
     standard: tableschema/2.0
   distributions:
   - path: /datasets/external_distributions_daily.csv
-    sha256: 497068d0a5fb10e207d414ae6f74fed2ddc9c999df1e4bd635eb617913eb4f0e
+    sha256: 4b30d173405af8d6fc7a7480d99add778800d265ec9380a5189ff0857d7cb89e
     media_type: text/csv
   relations:
   - predicate: dct:spatial

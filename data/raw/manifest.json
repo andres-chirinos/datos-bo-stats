@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "captured_at": "2026-12-27T03:14:01Z",
+  "captured_at": "2026-12-27T13:26:49Z",
   "snapshot_date": "2026-12-27",
-  "source_mode": "local_checkout",
-  "datos_bo_ref": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/025f1676-f67b-437b-9be1-9af9a1b426b7/scratch/datos-bo",
+  "source_mode": "github_api",
+  "datos_bo_ref": "https://github.com/andres-chirinos/datos-bo",
   "privacy_note": "Raw per-user GitHub logins are processed strictly in ephemeral local cache (data/raw/cache/, gitignored) and never persisted to version control.",
-  "ephemeral_cache_sha256": "30aeb44d97bf50118af8b505282a804e66e10180d0cd89cb61b2b829c6b6db7c",
-  "repositories_discovered": 30,
-  "repositories_ok": 28,
+  "ephemeral_cache_sha256": "5142a701774fe6ebaddae9112b8f66eb7bb5b0b0afcf48c7ae1b55d3e0aeb354",
+  "repositories_discovered": 31,
+  "repositories_ok": 29,
   "repositories_redirected": 1,
   "repositories_not_found": 1,
   "traffic_ok": 0,
@@ -40,7 +40,7 @@
       "stargazers_fetched": 0,
       "forks_fetched": 0,
       "contributors_fetched": 1,
-      "issues_fetched": 7,
+      "issues_fetched": 8,
       "releases_fetched": 1
     },
     {
@@ -76,7 +76,7 @@
       "stargazers_fetched": 0,
       "forks_fetched": 0,
       "contributors_fetched": 1,
-      "issues_fetched": 2,
+      "issues_fetched": 3,
       "releases_fetched": 0
     },
     {
@@ -128,6 +128,18 @@
       "releases_fetched": 0
     },
     {
+      "declared_full_name": "andres-chirinos/datos-bo-stats",
+      "resolved_full_name": "andres-chirinos/datos-bo-stats",
+      "ecosystem_role": "external_bundle",
+      "extraction_status": "ok",
+      "traffic_status": "forbidden_token_scope",
+      "stargazers_fetched": 0,
+      "forks_fetched": 0,
+      "contributors_fetched": 1,
+      "issues_fetched": 0,
+      "releases_fetched": 0
+    },
+    {
       "declared_full_name": "andres-chirinos/geodatos",
       "resolved_full_name": "andres-chirinos/geodatos",
       "ecosystem_role": "external_bundle",
@@ -148,7 +160,7 @@
       "stargazers_fetched": 0,
       "forks_fetched": 0,
       "contributors_fetched": 1,
-      "issues_fetched": 2,
+      "issues_fetched": 3,
       "releases_fetched": 0
     },
     {
@@ -220,7 +232,7 @@
       "stargazers_fetched": 0,
       "forks_fetched": 0,
       "contributors_fetched": 2,
-      "issues_fetched": 5052,
+      "issues_fetched": 2000,
       "releases_fetched": 0
     },
     {

@@ -8,6 +8,7 @@ andres-chirinos/ciencia,andres-chirinos/ciencia (external_bundle),external_bundl
 andres-chirinos/ckanext-odkn,andres-chirinos/ckanext-odkn (local_bundle_upstream),local_bundle_upstream,2026-12-07,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: sociest-ckan-mirror.
 andres-chirinos/datos-abiertos-lapaz,andres-chirinos/datos-abiertos-lapaz (external_bundle),external_bundle,2026-05-27,,Rol: external_bundle; estado federación: active; bundles: datos-abiertos-lapaz.
 andres-chirinos/datos-bo,andres-chirinos/datos-bo (core_hub),core_hub,2026-12-08,,Rol: core_hub; estado federación: core; bundles: datos-bo.
+andres-chirinos/datos-bo-stats,andres-chirinos/datos-bo-stats (external_bundle),external_bundle,2026-12-27,,Rol: external_bundle; estado federación: active; bundles: datos-bo-stats.
 andres-chirinos/geodatos,andres-chirinos/geodatos (external_bundle),external_bundle,2026-11-14,,Rol: external_bundle; estado federación: active; bundles: geodatos.
 andres-chirinos/ine-data,andres-chirinos/ine-data (external_bundle),external_bundle,2026-11-18,,Rol: external_bundle; estado federación: active; bundles: ine-data.
 andres-chirinos/inmobiliaria-bo,andres-chirinos/inmobiliaria-bo (external_bundle),external_bundle,2026-12-13,,Rol: external_bundle; estado federación: active; bundles: inmobiliaria-bo.
