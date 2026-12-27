@@ -1,0 +1,58 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "fields": [
+    {
+      "name": "source_code",
+      "type": "string",
+      "title": "Identificador declarado",
+      "description": "Identificador owner/repo declarado en datos-bo (bundles.yaml o knowledge/bundles/*); nulo solo en cardinalidad 0:1."
+    },
+    {
+      "name": "target_code",
+      "type": "string",
+      "title": "Identificador canónico resuelto",
+      "description": "Identificador owner/repo vigente en GitHub (clasificación repositorios_datos_bo); nulo solo en cardinalidad 1:0."
+    },
+    {
+      "name": "valid_from",
+      "type": "date",
+      "title": "Vigencia desde",
+      "description": "Inicio inclusivo del intervalo de validez [valid_from, valid_to).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "valid_to",
+      "type": "date",
+      "title": "Vigencia hasta",
+      "description": "Fin exclusivo del intervalo de validez; nulo si sigue vigente."
+    },
+    {
+      "name": "cardinality",
+      "type": "string",
+      "title": "Cardinalidad XKOS",
+      "description": "Tipo de correspondencia longitudinal entre identificador declarado y resuelto.",
+      "constraints": {
+        "required": true,
+        "enum": ["1:1", "1:N", "N:1", "M:N", "1:0", "0:1"]
+      }
+    },
+    {
+      "name": "weight",
+      "type": "number",
+      "title": "Peso de asignación",
+      "description": "Peso explícito en (0, 1] reservado únicamente para correspondencias 1:N o M:N sobre medidas aditivas.",
+      "constraints": {
+        "minimum": 0.000001,
+        "maximum": 1.0
+      }
+    },
+    {
+      "name": "rule_ref",
+      "type": "string",
+      "title": "Referencia a regla",
+      "description": "Ruta raíz-relativa al concepto Rule dentro del bundle (/rules/<id>.md) que documenta redirecciones o cuarentenas 1:0."
+    }
+  ]
+}

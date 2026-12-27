@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "crosswalks/repo_identificadores",
+  "resources": [
+    {
+      "id": "repo-identificadores-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "crosswalks/repo_identificadores.csv",
+      "contract_ref": "crosswalks/repo_identificadores.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

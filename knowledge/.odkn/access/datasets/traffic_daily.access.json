@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/traffic_daily",
+  "resources": [
+    {
+      "id": "traffic-daily-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/traffic_daily.csv",
+      "contract_ref": "datasets/traffic_daily.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

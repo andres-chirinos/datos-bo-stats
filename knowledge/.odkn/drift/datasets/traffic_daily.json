@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-27T03:21:03Z",
+  "concept_id": "datasets/traffic_daily",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3173,
+        "profiled_at": "2026-12-27T03:21:03Z",
+        "row_count": 29
+      },
+      "target_ref": "datasets/traffic_daily.csv",
+      "target_sha256": "bd0ef43f2415856da4d62006f3f8c539135a0c31bf4eeb77b0bb38d935e125c9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

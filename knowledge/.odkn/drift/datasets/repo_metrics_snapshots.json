@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-27T03:21:03Z",
+  "concept_id": "datasets/repo_metrics_snapshots",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 7428,
+        "profiled_at": "2026-12-27T03:21:03Z",
+        "row_count": 30
+      },
+      "target_ref": "datasets/repo_metrics_snapshots.csv",
+      "target_sha256": "b9dc067e2ae57117f50dd7e2e369d46659138211b1839c6053a3f476eb5e5d6c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

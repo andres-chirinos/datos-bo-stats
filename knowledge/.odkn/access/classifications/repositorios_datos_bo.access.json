@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/repositorios_datos_bo",
+  "resources": [
+    {
+      "id": "repositorios-datos-bo-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/repositorios_datos_bo.csv",
+      "contract_ref": "classifications/classification.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

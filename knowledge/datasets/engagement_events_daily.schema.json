@@ -1,0 +1,13 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "fields": [
+    {"name": "event_date", "type": "date", "title": "Fecha UTC del evento", "constraints": {"required": true}},
+    {"name": "repo_id", "type": "string", "title": "Identificador canónico del repositorio", "constraints": {"required": true}},
+    {"name": "ecosystem_role", "type": "string", "title": "Rol en el ecosistema datos-bo", "constraints": {"required": true, "enum": ["core_hub", "core_standard", "external_bundle", "local_bundle_upstream"]}},
+    {"name": "new_stars", "type": "integer", "title": "Nuevas estrellas humanas en la fecha", "constraints": {"required": true, "minimum": 0}},
+    {"name": "new_forks", "type": "integer", "title": "Nuevos forks humanos en la fecha", "constraints": {"required": true, "minimum": 0}},
+    {"name": "cumulative_stars", "type": "integer", "title": "Estrellas acumuladas hasta la fecha", "constraints": {"required": true, "minimum": 0}},
+    {"name": "cumulative_forks", "type": "integer", "title": "Forks acumulados hasta la fecha", "constraints": {"required": true, "minimum": 0}}
+  ],
+  "primaryKey": ["event_date", "repo_id"]
+}

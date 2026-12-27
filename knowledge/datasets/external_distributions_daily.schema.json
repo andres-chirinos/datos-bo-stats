@@ -1,0 +1,16 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "fields": [
+    {"name": "metric_date", "type": "date", "title": "Fecha UTC de la métrica", "constraints": {"required": true}},
+    {"name": "channel", "type": "string", "title": "Canal de distribución externo", "constraints": {"required": true, "enum": ["pypi", "zenodo"]}},
+    {"name": "asset_id", "type": "string", "title": "Identificador del paquete o registro", "constraints": {"required": true}},
+    {"name": "version_or_doi", "type": "string", "title": "Última versión PyPI o DOI Zenodo"},
+    {"name": "downloads_without_mirrors", "type": "integer", "title": "Descargas netas (PyPI sin mirrors / Zenodo total)", "constraints": {"minimum": 0}},
+    {"name": "downloads_with_mirrors", "type": "integer", "title": "Descargas brutas incluyendo mirrors (solo PyPI)", "constraints": {"minimum": 0}},
+    {"name": "downloads_unique", "type": "integer", "title": "Descargas únicas deduplicadas (Zenodo)", "constraints": {"minimum": 0}},
+    {"name": "views_total", "type": "integer", "title": "Vistas totales del registro (Zenodo)", "constraints": {"minimum": 0}},
+    {"name": "views_unique", "type": "integer", "title": "Vistas únicas deduplicadas (Zenodo)", "constraints": {"minimum": 0}},
+    {"name": "status", "type": "string", "title": "Estado de extracción del canal", "constraints": {"required": true}}
+  ],
+  "primaryKey": ["metric_date", "channel", "asset_id"]
+}

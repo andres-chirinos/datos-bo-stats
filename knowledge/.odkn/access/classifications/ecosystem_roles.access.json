@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/ecosystem_roles",
+  "resources": [
+    {
+      "id": "ecosystem-roles-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/ecosystem_roles.csv",
+      "contract_ref": "classifications/classification.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

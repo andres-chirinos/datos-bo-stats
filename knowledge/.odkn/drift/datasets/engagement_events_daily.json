@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-27T03:21:03Z",
+  "concept_id": "datasets/engagement_events_daily",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 951,
+        "observed_temporal": {
+          "end": "2026-12-07",
+          "start": "2024-10-21"
+        },
+        "profiled_at": "2026-12-27T03:21:03Z",
+        "row_count": 13
+      },
+      "target_ref": "datasets/engagement_events_daily.csv",
+      "target_sha256": "c3ff3fc4d91a6e4de965d33f83ee60310fbbf278b275e7ab52b98f15a8fc2919"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

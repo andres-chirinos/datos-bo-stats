@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/ecosystem_reach_snapshots",
+  "resources": [
+    {
+      "id": "ecosystem-reach-snapshots-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/ecosystem_reach_snapshots.csv",
+      "contract_ref": "datasets/ecosystem_reach_snapshots.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

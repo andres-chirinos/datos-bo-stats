@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/external_distributions_daily",
+  "resources": [
+    {
+      "id": "external-distributions-daily-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/external_distributions_daily.csv",
+      "contract_ref": "datasets/external_distributions_daily.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "fields": [
+    {"name": "snapshot_date", "type": "date", "title": "Fecha de corte UTC", "constraints": {"required": true}},
+    {"name": "scope_type", "type": "string", "title": "Dimensión de agregación", "constraints": {"required": true, "enum": ["ecosystem", "ecosystem_role", "owner"]}},
+    {"name": "scope_code", "type": "string", "title": "Código de segmento", "constraints": {"required": true}},
+    {"name": "repos_tracked", "type": "integer", "title": "Repositorios descubiertos en el segmento", "constraints": {"required": true, "minimum": 0}},
+    {"name": "repos_available", "type": "integer", "title": "Repositorios accesibles en GitHub", "constraints": {"required": true, "minimum": 0}},
+    {"name": "stargazers_coverage_complete", "type": "boolean", "title": "Cobertura completa del endpoint Stargazers en el segmento", "constraints": {"required": true}},
+    {"name": "stars_sum", "type": "integer", "title": "Suma bruta de estrellas", "constraints": {"required": true, "minimum": 0}},
+    {"name": "forks_sum", "type": "integer", "title": "Suma bruta de forks", "constraints": {"required": true, "minimum": 0}},
+    {"name": "watchers_sum", "type": "integer", "title": "Suma bruta de suscriptores", "constraints": {"required": true, "minimum": 0}},
+    {"name": "release_downloads_sum", "type": "integer", "title": "Suma de descargas de releases", "constraints": {"required": true, "minimum": 0}},
+    {"name": "unique_stargazers_dedup", "type": "integer", "title": "Stargazers humanos únicos deduplicados (nulo si el token no tiene alcance)", "constraints": {"minimum": 0}},
+    {"name": "unique_forkers_dedup", "type": "integer", "title": "Forkers humanos únicos deduplicados", "constraints": {"required": true, "minimum": 0}},
+    {"name": "unique_contributors_dedup", "type": "integer", "title": "Contribuidores humanos únicos deduplicados", "constraints": {"required": true, "minimum": 0}},
+    {"name": "unique_issue_pr_authors_dedup", "type": "integer", "title": "Autores de issues/PRs únicos deduplicados", "constraints": {"required": true, "minimum": 0}},
+    {"name": "unique_actors_all_dedup", "type": "integer", "title": "Total de cuentas humanas únicas deduplicadas", "constraints": {"required": true, "minimum": 0}},
+    {"name": "unique_external_actors_dedup", "type": "integer", "title": "Total de usuarios externos únicos deduplicados (sin mantenedor principal ni bots)", "constraints": {"required": true, "minimum": 0}},
+    {"name": "multi_repo_external_actors_2plus", "type": "integer", "title": "Usuarios externos que interactuaron con 2 o más repositorios", "constraints": {"required": true, "minimum": 0}},
+    {"name": "multi_repo_external_actors_3plus", "type": "integer", "title": "Usuarios externos que interactuaron con 3 o más repositorios", "constraints": {"required": true, "minimum": 0}},
+    {"name": "bots_excluded_count", "type": "integer", "title": "Cuentas bot excluidas del conteo humano", "constraints": {"required": true, "minimum": 0}}
+  ],
+  "primaryKey": ["snapshot_date", "scope_type", "scope_code"]
+}

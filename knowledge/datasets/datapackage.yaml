@@ -1,0 +1,35 @@
+$schema: https://datapackage.org/profiles/2.0/datapackage.json
+name: datos-bo-stats-datasets
+title: Series y cortes estadísticos de adopción y uso del ecosistema datos-bo
+license: CC-BY-4.0
+resources:
+  - name: repo_metrics_snapshots
+    path: repo_metrics_snapshots.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: repo_metrics_snapshots.schema.json
+  - name: ecosystem_reach_snapshots
+    path: ecosystem_reach_snapshots.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: ecosystem_reach_snapshots.schema.json
+  - name: engagement_events_daily
+    path: engagement_events_daily.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: engagement_events_daily.schema.json
+  - name: traffic_daily
+    path: traffic_daily.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: traffic_daily.schema.json
+  - name: external_distributions_daily
+    path: external_distributions_daily.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: external_distributions_daily.schema.json

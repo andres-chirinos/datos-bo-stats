@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/repo_metrics_snapshots",
+  "resources": [
+    {
+      "id": "repo-metrics-snapshots-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/repo_metrics_snapshots.csv",
+      "contract_ref": "datasets/repo_metrics_snapshots.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/engagement_events_daily",
+  "resources": [
+    {
+      "id": "engagement-events-daily-csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/engagement_events_daily.csv",
+      "contract_ref": "datasets/engagement_events_daily.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

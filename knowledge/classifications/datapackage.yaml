@@ -1,0 +1,17 @@
+$schema: https://datapackage.org/profiles/2.0/datapackage.json
+name: datos-bo-stats-classifications
+title: Clasificaciones controladas del observatorio de uso datos-bo
+license: CC-BY-4.0
+resources:
+  - name: ecosystem_roles
+    path: ecosystem_roles.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: classification.schema.json
+  - name: repositorios_datos_bo
+    path: repositorios_datos_bo.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: classification.schema.json

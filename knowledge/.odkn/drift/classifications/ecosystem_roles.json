@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-27T03:21:03Z",
+  "concept_id": "classifications/ecosystem_roles",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 697,
+        "profiled_at": "2026-12-27T03:21:03Z",
+        "row_count": 4
+      },
+      "target_ref": "classifications/ecosystem_roles.csv",
+      "target_sha256": "f33630e523af8c4f4c379e1eaf1460a3672695dc6c6537df2a91aa1a00deaf58"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

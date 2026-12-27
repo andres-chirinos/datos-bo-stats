@@ -1,0 +1,5 @@
+code,label,parent_code,valid_from,valid_to,notes
+core_hub,Hub Central del Catálogo,,2025-01-01,,"Repositorio integrador principal de DataMesh Bolivia (catálogo, portal estático y librería Python datos-bo)."
+core_standard,Estándar y CLI ODKN,,2025-01-01,,"Repositorio de especificación, esquemas JSON y CLI oficial de Open Data Knowledge Network (ODKN v0.4)."
+external_bundle,Bundle Federado Externo,core_hub,2025-01-01,,Repositorio ODKN independiente declarado en datos-bo/bundles.yaml (estado active o pending).
+local_bundle_upstream,Repositorio Upstream de Bundle Local,core_hub,2025-01-01,,Repositorio fuente en GitHub referenciado por un bundle embebido en datos-bo/knowledge/bundles/*.

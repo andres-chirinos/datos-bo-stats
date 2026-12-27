@@ -1,0 +1,11 @@
+$schema: https://datapackage.org/profiles/2.0/datapackage.json
+name: datos-bo-stats-crosswalks
+title: Crosswalk XKOS de identificadores de repositorios de datos-bo
+license: CC-BY-4.0
+resources:
+  - name: repo_identificadores
+    path: repo_identificadores.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: repo_identificadores.schema.json

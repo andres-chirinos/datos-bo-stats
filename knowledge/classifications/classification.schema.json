@@ -1,0 +1,52 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "fields": [
+    {
+      "name": "code",
+      "type": "string",
+      "title": "Código canónico",
+      "description": "Identificador único y estable del elemento en la clasificación.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "title": "Denominación oficial",
+      "description": "Etiqueta legible humana del elemento clasificado.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "parent_code",
+      "type": "string",
+      "title": "Código padre",
+      "description": "Código jerárquico superior dentro del ecosistema datos-bo, cuando aplica."
+    },
+    {
+      "name": "valid_from",
+      "type": "date",
+      "title": "Vigencia desde",
+      "description": "Inicio inclusivo del intervalo semiabierto [valid_from, valid_to).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "valid_to",
+      "type": "date",
+      "title": "Vigencia hasta",
+      "description": "Fin exclusivo del intervalo semiabierto [valid_from, valid_to); nulo si sigue vigente."
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "title": "Notas metodológicas",
+      "description": "Alcance, rol o metadatos de trazabilidad del código."
+    }
+  ],
+  "primaryKey": ["code"]
+}

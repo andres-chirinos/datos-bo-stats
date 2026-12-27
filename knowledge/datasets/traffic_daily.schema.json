@@ -1,0 +1,15 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "fields": [
+    {"name": "traffic_date", "type": "date", "title": "Fecha UTC de tráfico", "constraints": {"required": true}},
+    {"name": "repo_id", "type": "string", "title": "Identificador canónico del repositorio", "constraints": {"required": true}},
+    {"name": "ecosystem_role", "type": "string", "title": "Rol en el ecosistema datos-bo", "constraints": {"required": true, "enum": ["core_hub", "core_standard", "external_bundle", "local_bundle_upstream"]}},
+    {"name": "views_total", "type": "integer", "title": "Vistas de página totales en la fecha", "constraints": {"minimum": 0}},
+    {"name": "views_unique", "type": "integer", "title": "Visitantes únicos en la fecha", "constraints": {"minimum": 0}},
+    {"name": "clones_total", "type": "integer", "title": "Clones git totales en la fecha", "constraints": {"minimum": 0}},
+    {"name": "clones_unique", "type": "integer", "title": "Clonadores git únicos en la fecha", "constraints": {"minimum": 0}},
+    {"name": "access_status", "type": "string", "title": "Estado de acceso al endpoint Traffic API", "constraints": {"required": true}},
+    {"name": "captured_at", "type": "datetime", "title": "Instante UTC de captura del registro", "constraints": {"required": true}}
+  ],
+  "primaryKey": ["traffic_date", "repo_id"]
+}

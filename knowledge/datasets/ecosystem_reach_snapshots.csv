@@ -1,0 +1,10 @@
+snapshot_date,scope_type,scope_code,repos_tracked,repos_available,stargazers_coverage_complete,stars_sum,forks_sum,watchers_sum,release_downloads_sum,unique_stargazers_dedup,unique_forkers_dedup,unique_contributors_dedup,unique_issue_pr_authors_dedup,unique_actors_all_dedup,unique_external_actors_dedup,multi_repo_external_actors_2plus,multi_repo_external_actors_3plus,bots_excluded_count
+2026-12-27,ecosystem,all,30,29,false,27,15,11,263,,13,9,6,20,19,5,4,2
+2026-12-27,ecosystem_role,core_hub,1,1,true,0,0,0,2,0,0,1,1,1,0,0,0,0
+2026-12-27,ecosystem_role,core_standard,1,1,false,1,0,0,49,,0,3,1,3,2,0,0,0
+2026-12-27,ecosystem_role,external_bundle,11,11,true,0,1,0,0,0,1,4,1,4,3,2,1,1
+2026-12-27,ecosystem_role,local_bundle_upstream,17,16,false,26,14,11,212,,12,7,6,18,17,5,4,2
+2026-12-27,owner,andres-chirinos,18,18,false,1,3,1,51,,2,6,2,8,7,3,1,2
+2026-12-27,owner,datosbolivia,4,4,false,12,9,4,141,,9,5,4,14,13,2,1,0
+2026-12-27,owner,mauforonda,5,4,false,12,2,3,71,,2,2,3,4,4,1,1,1
+2026-12-27,owner,sociedatos,3,3,false,2,1,3,0,,1,3,1,3,2,2,2,0
