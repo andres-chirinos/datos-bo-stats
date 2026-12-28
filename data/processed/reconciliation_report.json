@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-27",
-  "captured_at": "2026-12-27T13:26:49Z",
+  "snapshot_date": "2026-12-28",
+  "captured_at": "2026-12-28T16:49:09Z",
   "repositories_discovered": 31,
   "repositories_canonical": 30,
   "crosswalk_entries": 31,
@@ -31,7 +31,7 @@
     ]
   },
   "ecosystem_summary": {
-    "snapshot_date": "2026-12-27",
+    "snapshot_date": "2026-12-28",
     "scope_type": "ecosystem",
     "scope_code": "all",
     "repos_tracked": 31,
@@ -75,26 +75,26 @@
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_identificadores.parquet",
       "rows": 31,
       "columns": 7,
-      "csv_sha256": "f4f83217dfe3ff5ac3d2ab1b1a62afe967435bf8aa1d34be14f8c12e35500b4c",
-      "parquet_sha256": "52823144850b3ac9f430b486b4bade42eea0be884b758ad45b95741991e5c88b",
+      "csv_sha256": "592a4a46d23afab2bc046c56ebc8854d46cdc723365a50678f33047e1cbbd191",
+      "parquet_sha256": "5676e07d02a8ba7830a3bd9e239e0a16205777999e77ce2bba46aa8c9248096a",
       "parity_verified": true
     },
     "repo_metrics_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/repo_metrics_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_metrics_snapshots.parquet",
-      "rows": 31,
+      "rows": 62,
       "columns": 32,
-      "csv_sha256": "9bb1b2924146f1216f076f697d8654488631a29dd711b76de1d46f0a51805891",
-      "parquet_sha256": "a0527d21e945a55132410128e86584360916aa27e104334d5e380293d5a5508f",
+      "csv_sha256": "f79b5fcd89bc71476bf78d91f09455740be97504af906891f873c924eb1f5972",
+      "parquet_sha256": "60494fc4818d83a7e6354ba73c25f643e44d5675907093f75ffdad76f2d7eabf",
       "parity_verified": true
     },
     "ecosystem_reach_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/ecosystem_reach_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/ecosystem_reach_snapshots.parquet",
-      "rows": 9,
+      "rows": 18,
       "columns": 19,
-      "csv_sha256": "05773cbf701ae6bcc4f9d350ded8ee7f28ebf5c29bc05ba1817c21704cf8c5e9",
-      "parquet_sha256": "a2ed14d9982652f28198389100660a2ea26ff33ca2efc4ead5a4ce9ef211fb54",
+      "csv_sha256": "34771e281dec08868fc5768699d2a387c6bc49fc806f26e8f3eae8b4f6fb8604",
+      "parquet_sha256": "98c6747cf1a474a9da176f17b8d9ac5664127db207b6d76667e8764376710773",
       "parity_verified": true
     },
     "engagement_events_daily.csv": {
@@ -109,19 +109,19 @@
     "traffic_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/traffic_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/traffic_daily.parquet",
-      "rows": 30,
+      "rows": 60,
       "columns": 9,
-      "csv_sha256": "d5ce4f78210147506d016d43218edd8a024e0d9f5619b628e3cc9fcb757bcd91",
-      "parquet_sha256": "37c9e928e23fe2b1d50c39dba92f4d7bde84eedc530a5d6732a15558ca384b26",
+      "csv_sha256": "2309d93ead994cc18f493f5d8e37d4f249a7ff46b738c324a68fce65873cb21c",
+      "parquet_sha256": "93ca0d58d8c66ee05e010faf23936e329c32a1dc8015a8e1078bb866b1f134eb",
       "parity_verified": true
     },
     "external_distributions_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/external_distributions_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/external_distributions_daily.parquet",
-      "rows": 40,
+      "rows": 43,
       "columns": 10,
-      "csv_sha256": "4b30d173405af8d6fc7a7480d99add778800d265ec9380a5189ff0857d7cb89e",
-      "parquet_sha256": "a5e0d066a8507e8fac0132f929c1e5554329f073464877b67e65f47163260922",
+      "csv_sha256": "a98b79f02f5c4efe1f6442b6ba5e8dc2d68883262926bb23d69646a236b38ad4",
+      "parquet_sha256": "b683c0b6add0b45f1bc69c156292eee888ea23e8d577a83553ca1f92b19a9715",
       "parity_verified": true
     }
   }

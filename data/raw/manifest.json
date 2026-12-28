@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "captured_at": "2026-12-27T13:26:49Z",
-  "snapshot_date": "2026-12-27",
+  "captured_at": "2026-12-28T16:49:09Z",
+  "snapshot_date": "2026-12-28",
   "source_mode": "github_api",
   "datos_bo_ref": "https://github.com/andres-chirinos/datos-bo",
   "privacy_note": "Raw per-user GitHub logins are processed strictly in ephemeral local cache (data/raw/cache/, gitignored) and never persisted to version control.",
-  "ephemeral_cache_sha256": "5142a701774fe6ebaddae9112b8f66eb7bb5b0b0afcf48c7ae1b55d3e0aeb354",
+  "ephemeral_cache_sha256": "935096c28f3aa208d0a173856524882375467c665e549e706f84370c6b0e3912",
   "repositories_discovered": 31,
   "repositories_ok": 29,
   "repositories_redirected": 1,
@@ -75,8 +75,8 @@
       "traffic_status": "forbidden_token_scope",
       "stargazers_fetched": 0,
       "forks_fetched": 0,
-      "contributors_fetched": 1,
-      "issues_fetched": 3,
+      "contributors_fetched": 2,
+      "issues_fetched": 5,
       "releases_fetched": 0
     },
     {
@@ -135,7 +135,7 @@
       "traffic_status": "forbidden_token_scope",
       "stargazers_fetched": 0,
       "forks_fetched": 0,
-      "contributors_fetched": 1,
+      "contributors_fetched": 2,
       "issues_fetched": 0,
       "releases_fetched": 0
     },

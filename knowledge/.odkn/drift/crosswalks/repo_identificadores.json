@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T13:28:12Z",
+  "checked_at": "2026-12-28T16:50:42Z",
   "concept_id": "crosswalks/repo_identificadores",
   "distributions": [
     {
@@ -13,11 +13,11 @@
             "status": "pass"
           }
         ],
-        "profiled_at": "2026-12-27T13:28:12Z",
+        "profiled_at": "2026-12-28T16:50:42Z",
         "row_count": 31
       },
       "target_ref": "crosswalks/repo_identificadores.csv",
-      "target_sha256": "f4f83217dfe3ff5ac3d2ab1b1a62afe967435bf8aa1d34be14f8c12e35500b4c"
+      "target_sha256": "592a4a46d23afab2bc046c56ebc8854d46cdc723365a50678f33047e1cbbd191"
     }
   ],
   "evidence_class": "observed_attestation",

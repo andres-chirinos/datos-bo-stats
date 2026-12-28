@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-27T13:28:12Z",
+  "checked_at": "2026-12-28T16:50:42Z",
   "concept_id": "classifications/ecosystem_roles",
   "distributions": [
     {
       "observed_profile": {
         "byte_size": 697,
-        "profiled_at": "2026-12-27T13:28:12Z",
+        "profiled_at": "2026-12-28T16:50:42Z",
         "row_count": 4
       },
       "target_ref": "classifications/ecosystem_roles.csv",
