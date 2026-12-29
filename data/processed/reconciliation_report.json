@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-28",
-  "captured_at": "2026-12-28T16:49:09Z",
+  "snapshot_date": "2026-12-29",
+  "captured_at": "2026-12-29T15:07:13Z",
   "repositories_discovered": 31,
   "repositories_canonical": 30,
   "crosswalk_entries": 31,
@@ -31,7 +31,7 @@
     ]
   },
   "ecosystem_summary": {
-    "snapshot_date": "2026-12-28",
+    "snapshot_date": "2026-12-29",
     "scope_type": "ecosystem",
     "scope_code": "all",
     "repos_tracked": 31,
@@ -40,7 +40,7 @@
     "stars_sum": 27,
     "forks_sum": 15,
     "watchers_sum": 11,
-    "release_downloads_sum": 356,
+    "release_downloads_sum": 358,
     "unique_stargazers_dedup": "",
     "unique_forkers_dedup": 13,
     "unique_contributors_dedup": 9,
@@ -75,26 +75,26 @@
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_identificadores.parquet",
       "rows": 31,
       "columns": 7,
-      "csv_sha256": "592a4a46d23afab2bc046c56ebc8854d46cdc723365a50678f33047e1cbbd191",
-      "parquet_sha256": "5676e07d02a8ba7830a3bd9e239e0a16205777999e77ce2bba46aa8c9248096a",
+      "csv_sha256": "c31d805698d5ee5beb9dcd39efbe164a7e63b14a2f44ac534ba3b235e5ca4748",
+      "parquet_sha256": "de64819ea15b239af17428b1247d9b2fbbb92d7c9156cfa7a47f10d9fcd10411",
       "parity_verified": true
     },
     "repo_metrics_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/repo_metrics_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_metrics_snapshots.parquet",
-      "rows": 62,
+      "rows": 93,
       "columns": 32,
-      "csv_sha256": "f79b5fcd89bc71476bf78d91f09455740be97504af906891f873c924eb1f5972",
-      "parquet_sha256": "60494fc4818d83a7e6354ba73c25f643e44d5675907093f75ffdad76f2d7eabf",
+      "csv_sha256": "c6eaf4d996f360df34462628a27a059fd2ebe40ac9b64613b784fcb992c8bcb0",
+      "parquet_sha256": "f4409a02328c36b5aacc0d50b083ea8f206e44e840bab98ff3294a8ef5f7863b",
       "parity_verified": true
     },
     "ecosystem_reach_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/ecosystem_reach_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/ecosystem_reach_snapshots.parquet",
-      "rows": 18,
+      "rows": 27,
       "columns": 19,
-      "csv_sha256": "34771e281dec08868fc5768699d2a387c6bc49fc806f26e8f3eae8b4f6fb8604",
-      "parquet_sha256": "98c6747cf1a474a9da176f17b8d9ac5664127db207b6d76667e8764376710773",
+      "csv_sha256": "e18a3d228792b4c131742ed9d07ca54d9a364140b9eac1ee0d15db61d2ade3a9",
+      "parquet_sha256": "704f1abf4c2a715d8212bd1d358ce5abd9173cadcd18070ec8be221640413d94",
       "parity_verified": true
     },
     "engagement_events_daily.csv": {
@@ -109,19 +109,19 @@
     "traffic_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/traffic_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/traffic_daily.parquet",
-      "rows": 60,
+      "rows": 90,
       "columns": 9,
-      "csv_sha256": "2309d93ead994cc18f493f5d8e37d4f249a7ff46b738c324a68fce65873cb21c",
-      "parquet_sha256": "93ca0d58d8c66ee05e010faf23936e329c32a1dc8015a8e1078bb866b1f134eb",
+      "csv_sha256": "d8e8ee9cc629c14ed4c9b5a0998dbb8a6773546de24458ed05408ac7db82aad9",
+      "parquet_sha256": "e0287bd34250d86620c868ee61252274310c5a9ff1e75eb5e7f1cd72403b8a66",
       "parity_verified": true
     },
     "external_distributions_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/external_distributions_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/external_distributions_daily.parquet",
-      "rows": 43,
+      "rows": 46,
       "columns": 10,
-      "csv_sha256": "a98b79f02f5c4efe1f6442b6ba5e8dc2d68883262926bb23d69646a236b38ad4",
-      "parquet_sha256": "b683c0b6add0b45f1bc69c156292eee888ea23e8d577a83553ca1f92b19a9715",
+      "csv_sha256": "5c47c450604551db3c7cfa22eb1d3aca9bdfad18cb1572ca151021e5176c8392",
+      "parquet_sha256": "6089900891d71d64f7f0f0629adcd6e40e00d7c4564cb24b5b5437f8159a2d15",
       "parity_verified": true
     }
   }

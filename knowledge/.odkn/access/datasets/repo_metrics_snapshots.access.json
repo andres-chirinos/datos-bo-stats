@@ -8,7 +8,7 @@
       "distribution_ref": "datasets/repo_metrics_snapshots.csv",
       "contract_ref": "datasets/repo_metrics_snapshots.schema.json",
       "connector_id": "duckdb-tabular",
-      "max_bytes_hint": 65536
+      "max_bytes_hint": 87828
     }
   ]
 }

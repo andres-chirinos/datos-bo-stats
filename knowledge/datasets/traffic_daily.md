@@ -25,7 +25,7 @@ x-odkn:
   coverage:
     temporal:
       start: '2026-12-27'
-      end: '2026-12-28'
+      end: '2026-12-29'
       accrual_periodicity: P1D
   metadata:
   - path: /datasets/datapackage.yaml
@@ -37,7 +37,7 @@ x-odkn:
     standard: tableschema/2.0
   distributions:
   - path: /datasets/traffic_daily.csv
-    sha256: 2309d93ead994cc18f493f5d8e37d4f249a7ff46b738c324a68fce65873cb21c
+    sha256: d8e8ee9cc629c14ed4c9b5a0998dbb8a6773546de24458ed05408ac7db82aad9
     media_type: text/csv
   relations:
   - predicate: dct:spatial

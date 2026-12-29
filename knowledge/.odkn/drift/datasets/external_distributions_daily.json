@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-28T16:50:42Z",
+  "checked_at": "2026-12-29T15:08:40Z",
   "concept_id": "datasets/external_distributions_daily",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 1920,
+        "byte_size": 2073,
         "observed_temporal": {
-          "end": "2026-12-28",
+          "end": "2026-12-29",
           "start": "2026-12-06"
         },
-        "profiled_at": "2026-12-28T16:50:42Z",
-        "row_count": 43
+        "profiled_at": "2026-12-29T15:08:40Z",
+        "row_count": 46
       },
       "target_ref": "datasets/external_distributions_daily.csv",
-      "target_sha256": "a98b79f02f5c4efe1f6442b6ba5e8dc2d68883262926bb23d69646a236b38ad4"
+      "target_sha256": "5c47c450604551db3c7cfa22eb1d3aca9bdfad18cb1572ca151021e5176c8392"
     }
   ],
   "evidence_class": "observed_attestation",
