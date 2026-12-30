@@ -25,6 +25,7 @@
   --border-subtle: light-dark(#e7ecf1, #222c37);
 
   --primary: light-dark(#1a4d7a, #63a4e8);
+  --primary-fg: light-dark(#ffffff, #0b1622);
   --primary-soft: light-dark(#e8f1fa, #1b3149);
   --accent-views: light-dark(#007934, #3fb96d);
   --accent-clones: light-dark(#b45309, #f59e0b);
@@ -43,10 +44,10 @@
     "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  --radius: 6px;
+  --radius: 4px;
   --shadow-sheet: light-dark(
-    0 1px 2px rgba(15, 23, 42, 0.05),
-    0 1px 3px rgba(0, 0, 0, 0.35)
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 1px 3px rgba(0, 0, 0, 0.3)
   );
 }
 
@@ -229,7 +230,12 @@ body {
   gap: 1.25rem;
 }
 
+main > * {
+  min-width: 0;
+}
+
 .sheet {
+  min-width: 0;
   background: var(--bg-sheet);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -284,9 +290,14 @@ body {
 
 /* Section Card */
 .section-card {
+  min-width: 0;
   padding: 1.25rem 1.35rem;
   display: grid;
   gap: 1rem;
+}
+
+.section-card > * {
+  min-width: 0;
 }
 
 .section-header {
@@ -345,7 +356,7 @@ body {
 }
 .seg-btn[aria-pressed="true"] {
   background: var(--primary);
-  color: #ffffff;
+  color: var(--primary-fg);
 }
 
 .export-group .export-btn {
@@ -397,7 +408,9 @@ body {
 .swatch-zenodo { background: var(--accent-zenodo); }
 
 .chart-stage {
+  min-width: 0;
   width: 100%;
+  max-width: 100%;
   overflow-x: auto;
   border: 1px solid var(--border-subtle);
   border-radius: 4px;
@@ -447,7 +460,10 @@ body {
 }
 
 .table-wrapper {
+  min-width: 0;
+  max-width: 100%;
   overflow: auto;
+  overflow-x: auto;
   max-inline-size: 100%;
   max-block-size: min(520px, 72vh);
   border: 1px solid var(--border-subtle);
@@ -675,3 +691,533 @@ body {
   justify-content: space-between;
   gap: 0.5rem;
 }
+
+/* Shared controls for Bloques 4–7 */
+.search-input,
+.select-input {
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.45rem 0.72rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.84rem;
+}
+
+.search-input {
+  width: 100%;
+}
+
+.search-input:focus-visible,
+.select-input:focus-visible,
+.bridging-btn:focus-visible,
+.neighbor-btn:focus-visible,
+.pkg-chip:focus-visible,
+.graph-node:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.select-field {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 100%;
+  min-width: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.select-label {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.muted-note {
+  font-size: 0.76rem;
+  color: var(--text-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bloque 4: Quality Metrics */
+.scorecard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.85rem;
+}
+
+.score-card {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.score-card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.score-card-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.score-card-pct {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-track {
+  height: 7px;
+  width: 100%;
+  border-radius: 2px;
+  background: var(--border-subtle);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 1px;
+  background: var(--primary);
+  transition: width 220ms ease;
+}
+
+.progress-fill.fill-ok {
+  background: var(--accent-views);
+}
+
+.progress-fill.fill-warn {
+  background: var(--accent-clones);
+}
+
+.progress-fill.fill-muted {
+  background: var(--text-subtle);
+}
+
+.score-card-meta {
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.quality-subpanel {
+  display: grid;
+  gap: 0.55rem;
+  padding-block-start: 0.4rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.subpanel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.subpanel-head .sub-heading {
+  margin: 0;
+}
+
+.stacked-bar {
+  display: flex;
+  width: 100%;
+  height: 16px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.stacked-seg {
+  height: 100%;
+  min-width: 2px;
+}
+
+.bucket-s4 { background: light-dark(#007934, #3fb96d); }
+.bucket-s3 { background: light-dark(#1a4d7a, #63a4e8); }
+.bucket-s2 { background: light-dark(#4a7ca8, #4d88c4); }
+.bucket-s1 { background: light-dark(#b45309, #f59e0b); }
+.bucket-s0 { background: light-dark(#94a3b8, #475569); }
+
+.legend-pills,
+.license-pills,
+.bridging-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.legend-chip,
+.license-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  background: var(--bg-sheet);
+  font-size: 0.74rem;
+  color: var(--text-main);
+  font-variant-numeric: tabular-nums;
+}
+
+.license-pill-count {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Bloque 5: Package Participation */
+.mini-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.75rem;
+}
+
+.mini-kpi {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  display: grid;
+  gap: 0.15rem;
+}
+
+.mini-kpi-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.mini-kpi-val {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.mini-kpi-sub {
+  font-size: 0.71rem;
+  color: var(--text-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.participation-svg {
+  width: 100%;
+  height: auto;
+  min-width: 560px;
+  display: block;
+}
+
+.share-cell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.share-mini-track {
+  width: 56px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--border-subtle);
+  overflow: hidden;
+  display: inline-block;
+}
+
+.share-mini-fill {
+  height: 100%;
+  background: var(--primary);
+  display: block;
+}
+
+/* Bloque 6: Relationship Graph */
+.graph-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .graph-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.graph-canvas-wrap {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  padding: 0.65rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.relationship-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.graph-node {
+  cursor: pointer;
+}
+
+.graph-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.73rem;
+  color: var(--text-muted);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-dot-local { background: var(--primary); }
+.legend-dot-fed { background: var(--accent-views); }
+
+.legend-line {
+  width: 18px;
+  height: 0;
+  border-top: 2px solid var(--primary);
+  display: inline-block;
+}
+
+.legend-line-shared {
+  border-top-style: dashed;
+  border-top-color: var(--accent-clones);
+}
+
+.graph-inspector {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  padding: 0.95rem 1rem;
+  display: grid;
+  gap: 0.75rem;
+  min-height: 220px;
+}
+
+.inspector-empty {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.inspector-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.inspector-title {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  color: var(--text-main);
+}
+
+.inspector-meta {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.inspector-neighbors {
+  display: grid;
+  gap: 0.4rem;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.neighbor-btn {
+  text-align: left;
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--bg-sheet);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.77rem;
+  cursor: pointer;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.neighbor-btn:hover {
+  border-color: var(--primary);
+  background: var(--bg-hover);
+}
+
+.neighbor-row-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+.neighbor-meta {
+  font-size: 0.71rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bridging-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.bridging-btn:hover,
+.bridging-btn[aria-pressed="true"] {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+/* Bloque 7: Institutions, Curators & Owners */
+.tablist-segmented {
+  width: fit-content;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.tablist-segmented .seg-btn[aria-selected="true"] {
+  background: var(--primary);
+  color: var(--primary-fg);
+}
+
+.inst-panel {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.inst-panel > * {
+  min-width: 0;
+}
+
+.inst-bars {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+}
+
+.inst-bar-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 230px) minmax(80px, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.79rem;
+}
+
+@media (max-width: 600px) {
+  .inst-bar-row {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+.inst-bar-name {
+  font-weight: 600;
+  color: var(--text-main);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.inst-bar-track {
+  height: 9px;
+  border-radius: 2px;
+  background: var(--border-subtle);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.inst-bar-fill {
+  height: 100%;
+  background: var(--primary);
+}
+
+.inst-bar-val {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.pkg-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.pkg-chip {
+  display: inline-block;
+  padding: 0.12rem 0.42rem;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--primary);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-decoration: none;
+}
+
+.pkg-chip:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.pkg-chip-more {
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+}
+
