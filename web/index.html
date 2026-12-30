@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        document.querySelector('meta[name="color-scheme"]').content =
+          localStorage.getItem("color-scheme") ?? "light dark";
+      } catch {}
+    </script>
+    <title>Estadísticas del Ecosistema · Datos Bolivia</title>
+    <meta
+      name="description"
+      content="Tablero público de adopción, actividad de repositorios, descargas PyPI, Zenodo DOI y salud del ecosistema abierto de Datos Bolivia."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="tricolor-bar" aria-hidden="true">
+      <span class="bo-red"></span>
+      <span class="bo-yellow"></span>
+      <span class="bo-green"></span>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-block">
+          <div class="brand-kicker">Observatorio de adopción abierta · Bolivia</div>
+          <h1>Estadísticas del Ecosistema Datos Bolivia</h1>
+          <p class="brand-subtitle">
+            Métricas verificadas de uso, descargas PyPI, tráfico GitHub, citas Zenodo DOI,
+            ranking de repositorios y salud técnica sin datos personales ni bots.
+          </p>
+        </div>
+
+        <div class="header-actions">
+          <span id="snapshot-badge" class="meta-pill" aria-live="polite">Cargando corte…</span>
+          <a
+            href="https://www.andreschirinos.com/datos-bo/"
+            class="btn-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Portal Datos Bolivia ↗
+          </a>
+          <a
+            href="https://github.com/andres-chirinos/datos-bo-stats"
+            class="btn-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Cambiar tema de color"
+            title="Cambiar entre modo claro y oscuro"
+          >
+            <span class="theme-option-to-dark">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+              <span>Oscuro</span>
+            </span>
+            <span class="theme-option-to-light">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="5" />
+                <line x1="12" y1="1" x2="12" y2="3" />
+                <line x1="12" y1="21" x2="12" y2="23" />
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                <line x1="1" y1="12" x2="3" y2="12" />
+                <line x1="21" y1="12" x2="23" y2="12" />
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+              </svg>
+              <span>Claro</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <!-- KPI Summary Strip -->
+      <section aria-label="Resumen de adopción del ecosistema">
+        <dl id="kpi-grid" class="sheet kpi-grid">
+          <div class="kpi-cell">
+            <dt>Descargas PyPI</dt>
+            <dd id="kpi-pypi">—</dd>
+            <span id="kpi-pypi-sub" class="kpi-sub">Sin espejos</span>
+          </div>
+          <div class="kpi-cell">
+            <dt>Actores externos únicos</dt>
+            <dd id="kpi-actors">—</dd>
+            <span id="kpi-actors-sub" class="kpi-sub">Deduplicados sin bots</span>
+          </div>
+          <div class="kpi-cell">
+            <dt>Repositorios monitoreados</dt>
+            <dd id="kpi-repos">—</dd>
+            <span id="kpi-repos-sub" class="kpi-sub">Estrellas · forks</span>
+          </div>
+          <div class="kpi-cell">
+            <dt>Zenodo (DOI)</dt>
+            <dd id="kpi-zenodo">—</dd>
+            <span id="kpi-zenodo-sub" class="kpi-sub">Descargas y vistas</span>
+          </div>
+        </dl>
+      </section>
+
+      <!-- BLOCK 1: Temporal Evolution -->
+      <section aria-labelledby="temporal-heading" class="sheet section-card">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Bloque 1 · Evolución temporal</div>
+            <h2 id="temporal-heading">Descargas PyPI, tráfico GitHub y distribución Zenodo DOI</h2>
+            <p id="temporal-subtitle" class="section-desc">
+              Serie diaria consolidada sin espejos ni cuentas automatizadas.
+            </p>
+          </div>
+
+          <div class="toolbar-cluster">
+            <div class="segmented" role="group" aria-label="Rango temporal">
+              <button type="button" class="seg-btn" data-range="7d" aria-pressed="false">7d</button>
+              <button type="button" class="seg-btn" data-range="30d" aria-pressed="false">30d</button>
+              <button type="button" class="seg-btn" data-range="90d" aria-pressed="false">90d</button>
+              <button type="button" class="seg-btn" data-range="all" aria-pressed="true">Todo</button>
+            </div>
+
+            <div class="export-group" role="group" aria-label="Descargar datos y gráfica">
+              <button type="button" id="btn-export-csv" class="export-btn">CSV</button>
+              <button type="button" id="btn-export-png" class="export-btn">PNG</button>
+              <button type="button" id="btn-export-svg" class="export-btn">SVG</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="metric-tabs" role="group" aria-label="Serie visible">
+          <button type="button" class="metric-pill" data-series="pypi_downloads" aria-pressed="true">
+            <span class="swatch swatch-pypi" aria-hidden="true"></span>
+            Descargas PyPI
+          </button>
+          <button type="button" class="metric-pill" data-series="github_views" aria-pressed="false">
+            <span class="swatch swatch-views" aria-hidden="true"></span>
+            Vistas GitHub
+          </button>
+          <button type="button" class="metric-pill" data-series="github_clones" aria-pressed="false">
+            <span class="swatch swatch-clones" aria-hidden="true"></span>
+            Clones GitHub
+          </button>
+          <button type="button" class="metric-pill" data-series="zenodo_downloads" aria-pressed="false">
+            <span class="swatch swatch-zenodo" aria-hidden="true"></span>
+            Zenodo DOI
+          </button>
+        </div>
+
+        <div class="chart-stage">
+          <svg
+            id="evolution-chart"
+            viewBox="0 0 880 280"
+            role="img"
+            aria-label="Gráfica de evolución temporal del ecosistema"
+            class="evolution-svg"
+          ></svg>
+        </div>
+
+        <div id="chart-footnote" class="chart-footnote"></div>
+      </section>
+
+      <!-- BLOCK 2: Interactive Repository Ranking -->
+      <section aria-labelledby="ranking-heading" class="sheet section-card">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Bloque 2 · Ranking interactivo</div>
+            <h2 id="ranking-heading">Repositorios del ecosistema Datos Bolivia</h2>
+            <p class="section-desc">
+              Filtra por nombre, propietario, lenguaje o rol y ordena por estrellas, forks, actividad o descargas.
+            </p>
+          </div>
+          <span id="ranking-count" class="meta-pill">0 repositorios</span>
+        </div>
+
+        <div class="filter-bar">
+          <label class="search-field">
+            <span class="sr-only">Buscar repositorio</span>
+            <input
+              id="repo-search"
+              type="search"
+              placeholder="Buscar repositorio, propietario, lenguaje o rol…"
+              autocomplete="off"
+            />
+          </label>
+
+          <div class="segmented" role="group" aria-label="Filtrar por rol">
+            <button type="button" class="seg-btn" data-role="all" aria-pressed="true">Todos</button>
+            <button type="button" class="seg-btn" data-role="core" aria-pressed="false">Núcleo</button>
+            <button type="button" class="seg-btn" data-role="external_bundle" aria-pressed="false">Federados</button>
+            <button type="button" class="seg-btn" data-role="local_bundle_upstream" aria-pressed="false">Fuentes locales</button>
+          </div>
+        </div>
+
+        <div
+          tabindex="0"
+          role="region"
+          aria-labelledby="repos-table-caption"
+          class="table-wrapper"
+        >
+          <table id="repos-table" class="data-table">
+            <caption id="repos-table-caption" class="sr-only">
+              Ranking interactivo de repositorios del ecosistema Datos Bolivia
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" data-type="string">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Repositorio <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="string">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Rol <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="number" class="num-col" aria-sort="descending">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Estrellas <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="number" class="num-col">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Forks <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="number" class="num-col">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Descargas <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="number" class="num-col">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Vistas 14d <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="string">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Último push <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+                <th scope="col" data-type="string">
+                  <button type="button" commandfor="repos-table" command="--sort" aria-description="Ordenable">
+                    Lenguaje <span class="sort-indicator" aria-hidden="true"></span>
+                  </button>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="repos-tbody"></tbody>
+          </table>
+        </div>
+        <div id="table-status" role="status" class="sr-only"></div>
+      </section>
+
+      <!-- BLOCK 3: Ecosystem Health & Quality -->
+      <section aria-labelledby="health-heading" class="sheet section-card">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Bloque 3 · Salud del ecosistema y calidad</div>
+            <h2 id="health-heading">Actores deduplicados sin bots, cobertura observada y estado de deriva</h2>
+            <p class="section-desc">
+              Auditoría automatizada de integridad, privacidad sin identidades crudas y paridad CSV/Parquet.
+            </p>
+          </div>
+          <span id="drift-pill" class="status-pill status-ok">Deriva: 0 cambios</span>
+        </div>
+
+        <div id="health-cards" class="health-grid"></div>
+
+        <div class="role-breakdown-wrap">
+          <h3 class="sub-heading">Cobertura por rol del ecosistema</h3>
+          <div id="role-breakdown" class="role-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>
+          Datos Bolivia · Paquete abierto <code>datos-bo-stats</code> · Sin datos personales ni rastreadores.
+        </span>
+        <span id="footer-generated">Generado automáticamente desde CSVs verificados.</span>
+      </div>
+    </footer>
+  </body>
+</html>
