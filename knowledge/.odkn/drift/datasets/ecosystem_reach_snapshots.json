@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-29T15:08:40Z",
+  "checked_at": "2026-12-30T14:28:31Z",
   "concept_id": "datasets/ecosystem_reach_snapshots",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 2367,
+        "byte_size": 3026,
         "observed_temporal": {
-          "end": "2026-12-29",
+          "end": "2026-12-30",
           "start": "2026-12-27"
         },
-        "profiled_at": "2026-12-29T15:08:40Z",
-        "row_count": 27
+        "profiled_at": "2026-12-30T14:28:31Z",
+        "row_count": 36
       },
       "target_ref": "datasets/ecosystem_reach_snapshots.csv",
-      "target_sha256": "e18a3d228792b4c131742ed9d07ca54d9a364140b9eac1ee0d15db61d2ade3a9"
+      "target_sha256": "144dacf5c79da1c59f6f871b9ee0198fbd1d75d2a4da78ede698209fa82baa4a"
     }
   ],
   "evidence_class": "observed_attestation",

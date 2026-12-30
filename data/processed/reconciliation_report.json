@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-29",
-  "captured_at": "2026-12-29T15:07:13Z",
+  "snapshot_date": "2026-12-30",
+  "captured_at": "2026-12-30T14:27:10Z",
   "repositories_discovered": 31,
   "repositories_canonical": 30,
   "crosswalk_entries": 31,
@@ -31,7 +31,7 @@
     ]
   },
   "ecosystem_summary": {
-    "snapshot_date": "2026-12-29",
+    "snapshot_date": "2026-12-30",
     "scope_type": "ecosystem",
     "scope_code": "all",
     "repos_tracked": 31,
@@ -75,26 +75,26 @@
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_identificadores.parquet",
       "rows": 31,
       "columns": 7,
-      "csv_sha256": "c31d805698d5ee5beb9dcd39efbe164a7e63b14a2f44ac534ba3b235e5ca4748",
-      "parquet_sha256": "de64819ea15b239af17428b1247d9b2fbbb92d7c9156cfa7a47f10d9fcd10411",
+      "csv_sha256": "8519eedbbfc3c9c9fa31e0acad7a5c05cc76e8915d0c23df6f477fa642e694ec",
+      "parquet_sha256": "90b49c7f32cde8fdcf440777a7f3698d3bf96b63a14d5cee672e112cb239ba86",
       "parity_verified": true
     },
     "repo_metrics_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/repo_metrics_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_metrics_snapshots.parquet",
-      "rows": 93,
+      "rows": 124,
       "columns": 32,
-      "csv_sha256": "c6eaf4d996f360df34462628a27a059fd2ebe40ac9b64613b784fcb992c8bcb0",
-      "parquet_sha256": "f4409a02328c36b5aacc0d50b083ea8f206e44e840bab98ff3294a8ef5f7863b",
+      "csv_sha256": "b6aa983d3bfe1a5a9a1a0faea436a7d6e459b9811b2c1ac444ca4127039f6b6b",
+      "parquet_sha256": "83b333e3e4c78536587fdf59c0fcc96da653a0802f1ba5b1b0704d571aad9125",
       "parity_verified": true
     },
     "ecosystem_reach_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/ecosystem_reach_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/ecosystem_reach_snapshots.parquet",
-      "rows": 27,
+      "rows": 36,
       "columns": 19,
-      "csv_sha256": "e18a3d228792b4c131742ed9d07ca54d9a364140b9eac1ee0d15db61d2ade3a9",
-      "parquet_sha256": "704f1abf4c2a715d8212bd1d358ce5abd9173cadcd18070ec8be221640413d94",
+      "csv_sha256": "144dacf5c79da1c59f6f871b9ee0198fbd1d75d2a4da78ede698209fa82baa4a",
+      "parquet_sha256": "baa7aeea283b61ddcbc61accac2e7bcfd5d371df29f1e47489eb9e3dbcea5a51",
       "parity_verified": true
     },
     "engagement_events_daily.csv": {
@@ -109,19 +109,19 @@
     "traffic_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/traffic_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/traffic_daily.parquet",
-      "rows": 90,
+      "rows": 120,
       "columns": 9,
-      "csv_sha256": "d8e8ee9cc629c14ed4c9b5a0998dbb8a6773546de24458ed05408ac7db82aad9",
-      "parquet_sha256": "e0287bd34250d86620c868ee61252274310c5a9ff1e75eb5e7f1cd72403b8a66",
+      "csv_sha256": "c928577dd36585530f95072e8920d701bb15ce82aa798d0e150dcbdb283938f6",
+      "parquet_sha256": "d08f08821c77deaa8a61d9072a8a93ed9fc631bd0e531a95b920de76cec50228",
       "parity_verified": true
     },
     "external_distributions_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/external_distributions_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/external_distributions_daily.parquet",
-      "rows": 46,
+      "rows": 49,
       "columns": 10,
-      "csv_sha256": "5c47c450604551db3c7cfa22eb1d3aca9bdfad18cb1572ca151021e5176c8392",
-      "parquet_sha256": "6089900891d71d64f7f0f0629adcd6e40e00d7c4564cb24b5b5437f8159a2d15",
+      "csv_sha256": "188b8bb28e6575b628ea7419b7ee15c03ab34a02cb2ba3c52dc8232af6e3199c",
+      "parquet_sha256": "f40e2c5a1cddc5f6debd2e9b7dbe0ebd91270d3c7973c29d90ebead398238e99",
       "parity_verified": true
     }
   }

@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-29T15:08:40Z",
+  "checked_at": "2026-12-30T14:28:31Z",
   "concept_id": "datasets/repo_metrics_snapshots",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 21957,
-        "profiled_at": "2026-12-29T15:08:40Z",
-        "row_count": 93
+        "byte_size": 29098,
+        "profiled_at": "2026-12-30T14:28:31Z",
+        "row_count": 124
       },
       "target_ref": "datasets/repo_metrics_snapshots.csv",
-      "target_sha256": "c6eaf4d996f360df34462628a27a059fd2ebe40ac9b64613b784fcb992c8bcb0"
+      "target_sha256": "b6aa983d3bfe1a5a9a1a0faea436a7d6e459b9811b2c1ac444ca4127039f6b6b"
     }
   ],
   "evidence_class": "observed_attestation",
