@@ -1,4 +1,5 @@
 source_code,target_code,valid_from,valid_to,cardinality,weight,rule_ref
+andres-chirinos/air-quality-lapaz,andres-chirinos/air-quality-lapaz,2025-06-18,,1:1,,
 andres-chirinos/anh-dispatch-reports,andres-chirinos/anh-dispatch-reports,2025-06-15,,1:1,,
 andres-chirinos/archivo-asamblea,andres-chirinos/archivo-asamblea,2026-11-29,,1:1,,
 andres-chirinos/bcb-data,andres-chirinos/bcb-data,2026-11-18,,1:1,,
@@ -13,9 +14,11 @@ andres-chirinos/geodatos,andres-chirinos/geodatos,2026-11-14,,1:1,,
 andres-chirinos/ine-data,andres-chirinos/ine-data,2026-11-18,,1:1,,
 andres-chirinos/inmobiliaria-bo,andres-chirinos/inmobiliaria-bo,2026-12-13,,1:1,,
 andres-chirinos/monitorbolivia,andres-chirinos/monitorbolivia-old,2024-11-25,,1:1,,/rules/resolucion_alias_y_404.md
+andres-chirinos/obs-organo-judicial,andres-chirinos/obs-organo-judicial,2026-12-21,,1:1,,
 andres-chirinos/obscd,andres-chirinos/obscd,2026-11-28,,1:1,,
 andres-chirinos/odkn,andres-chirinos/odkn,2026-12-01,,1:1,,
 andres-chirinos/p2p-bob-exchange,andres-chirinos/p2p-bob-exchange,2025-05-02,,1:1,,
+andres-chirinos/seprec-data,andres-chirinos/seprec-data,2025-08-30,,1:1,,
 andres-chirinos/sismos,andres-chirinos/sismos,2026-10-04,,1:1,,
 andres-chirinos/snis,andres-chirinos/snis,2026-11-14,,1:1,,
 datosbolivia/censos,datosbolivia/censos,2025-09-03,,1:1,,
@@ -26,7 +29,7 @@ mauforonda/bcb_semanal,mauforonda/bcb_semanal,2025-12-13,,1:1,,
 mauforonda/cartera_de_creditos_en_bolivia,mauforonda/cartera_de_creditos_en_bolivia,2021-11-05,,1:1,,
 mauforonda/catalogo-ine,mauforonda/catalogo-ine,2022-01-28,,1:1,,
 mauforonda/dolares,mauforonda/dolares,2024-08-05,,1:1,,
-mauforonda/indicadores_inflacion,,2026-12-30,,1:0,,/rules/resolucion_alias_y_404.md
+mauforonda/indicadores_inflacion,,2026-12-31,,1:0,,/rules/resolucion_alias_y_404.md
 sociedatos/bo-combustible,sociedatos/bo-combustible,2025-03-18,,1:1,,
 sociedatos/bo-meteorologia,sociedatos/bo-meteorologia,2022-08-29,,1:1,,
 sociedatos/bo-mortalidad,sociedatos/bo-mortalidad,2022-01-30,,1:1,,

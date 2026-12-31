@@ -9,6 +9,7 @@ event_date,repo_id,ecosystem_role,new_stars,new_forks,cumulative_stars,cumulativ
 2025-12-18,datosbolivia/elecciones2025,local_bundle_upstream,0,1,0,7
 2025-12-29,datosbolivia/elecciones2025,local_bundle_upstream,0,1,0,8
 2026-04-01,datosbolivia/censos,local_bundle_upstream,0,1,0,1
+2026-06-23,andres-chirinos/air-quality-lapaz,external_bundle,0,1,0,1
 2026-10-01,sociedatos/bo-combustible,local_bundle_upstream,0,1,0,1
 2026-11-29,andres-chirinos/obscd,external_bundle,0,1,0,1
 2026-12-07,andres-chirinos/ckanext-odkn,local_bundle_upstream,0,1,0,1

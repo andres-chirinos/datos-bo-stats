@@ -1,7 +1,8 @@
 code,label,parent_code,valid_from,valid_to,notes
+andres-chirinos/air-quality-lapaz,andres-chirinos/air-quality-lapaz (external_bundle),external_bundle,2025-06-18,,Rol: external_bundle; estado federación: active; bundles: air-quality-lapaz.
 andres-chirinos/anh-dispatch-reports,andres-chirinos/anh-dispatch-reports (local_bundle_upstream),local_bundle_upstream,2025-06-15,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: anh-dispatch-reports.
 andres-chirinos/archivo-asamblea,andres-chirinos/archivo-asamblea (external_bundle),external_bundle,2026-11-29,,Rol: external_bundle; estado federación: pending; bundles: archivo-asamblea.
-andres-chirinos/bcb-data,andres-chirinos/bcb-data (external_bundle),external_bundle,2026-11-18,,Rol: external_bundle; estado federación: pending; bundles: bcb-data.
+andres-chirinos/bcb-data,andres-chirinos/bcb-data (external_bundle),external_bundle,2026-11-18,,Rol: external_bundle; estado federación: active; bundles: bcb-data.
 andres-chirinos/bo-combustible,andres-chirinos/bo-combustible (external_bundle),external_bundle,2026-10-01,,Rol: external_bundle; estado federación: active; bundles: bo-combustible.
 andres-chirinos/bo-comex,andres-chirinos/bo-comex (external_bundle),external_bundle,2026-11-12,,Rol: external_bundle; estado federación: active; bundles: bo-comex.
 andres-chirinos/ciencia,andres-chirinos/ciencia (external_bundle),external_bundle,2026-11-29,,Rol: external_bundle; estado federación: active; bundles: ciencia.
@@ -13,9 +14,11 @@ andres-chirinos/geodatos,andres-chirinos/geodatos (external_bundle),external_bun
 andres-chirinos/ine-data,andres-chirinos/ine-data (external_bundle),external_bundle,2026-11-18,,Rol: external_bundle; estado federación: active; bundles: ine-data.
 andres-chirinos/inmobiliaria-bo,andres-chirinos/inmobiliaria-bo (external_bundle),external_bundle,2026-12-13,,Rol: external_bundle; estado federación: active; bundles: inmobiliaria-bo.
 andres-chirinos/monitorbolivia-old,andres-chirinos/monitorbolivia-old (local_bundle_upstream),local_bundle_upstream,2024-11-25,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: monitorbolivia.
+andres-chirinos/obs-organo-judicial,andres-chirinos/obs-organo-judicial (external_bundle),external_bundle,2026-12-21,,Rol: external_bundle; estado federación: active; bundles: obs-organo-judicial.
 andres-chirinos/obscd,andres-chirinos/obscd (external_bundle),external_bundle,2026-11-28,,Rol: external_bundle; estado federación: active; bundles: obscd.
 andres-chirinos/odkn,andres-chirinos/odkn (core_standard),core_standard,2026-12-01,,Rol: core_standard; estado federación: core; bundles: odkn.
 andres-chirinos/p2p-bob-exchange,andres-chirinos/p2p-bob-exchange (local_bundle_upstream),local_bundle_upstream,2025-05-02,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: p2p-bob-exchange.
+andres-chirinos/seprec-data,andres-chirinos/seprec-data (external_bundle),external_bundle,2025-08-30,,Rol: external_bundle; estado federación: active; bundles: seprec-data.
 andres-chirinos/sismos,andres-chirinos/sismos (local_bundle_upstream),local_bundle_upstream,2026-10-04,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: sismos.
 andres-chirinos/snis,andres-chirinos/snis (external_bundle),external_bundle,2026-11-14,,Rol: external_bundle; estado federación: active; bundles: snis.
 datosbolivia/censos,datosbolivia/censos (local_bundle_upstream),local_bundle_upstream,2025-09-03,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: censo-2024.
@@ -26,6 +29,6 @@ mauforonda/bcb_semanal,mauforonda/bcb_semanal (local_bundle_upstream),local_bund
 mauforonda/cartera_de_creditos_en_bolivia,mauforonda/cartera_de_creditos_en_bolivia (local_bundle_upstream),local_bundle_upstream,2021-11-05,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: cartera-creditos.
 mauforonda/catalogo-ine,mauforonda/catalogo-ine (local_bundle_upstream),local_bundle_upstream,2022-01-28,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: catalogo-ine.
 mauforonda/dolares,mauforonda/dolares (local_bundle_upstream),local_bundle_upstream,2024-08-05,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: dolares.
-sociedatos/bo-combustible,sociedatos/bo-combustible (local_bundle_upstream),local_bundle_upstream,2025-03-18,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: oil-stations.
+sociedatos/bo-combustible,sociedatos/bo-combustible (local_bundle_upstream),local_bundle_upstream,2025-03-18,,"Rol: local_bundle_upstream; estado federación: local_upstream; bundles: anh-dispatch-reports,oil-stations."
 sociedatos/bo-meteorologia,sociedatos/bo-meteorologia (local_bundle_upstream),local_bundle_upstream,2022-08-29,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: meteorologia-bolivia.
 sociedatos/bo-mortalidad,sociedatos/bo-mortalidad (local_bundle_upstream),local_bundle_upstream,2022-01-30,,Rol: local_bundle_upstream; estado federación: local_upstream; bundles: bo-mortalidad.

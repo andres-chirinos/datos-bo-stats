@@ -30,7 +30,7 @@ x-odkn:
     standard: tableschema/2.0
   distributions:
   - path: /classifications/repositorios_datos_bo.csv
-    sha256: a06913031c4bebfbe61d7fbeef81b9cab18e6c0c73554a31f6f7f41684f67fc2
+    sha256: 994a0b640f7afcebe9e1816a11145580cc1c9c1606e6680c1dad06532e420a9c
     media_type: text/csv
   relations:
   - predicate: skos:broader

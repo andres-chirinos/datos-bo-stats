@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "captured_at": "2026-12-30T14:27:10Z",
-  "snapshot_date": "2026-12-30",
+  "captured_at": "2026-12-31T14:38:47Z",
+  "snapshot_date": "2026-12-31",
   "source_mode": "github_api",
   "datos_bo_ref": "https://github.com/andres-chirinos/datos-bo",
   "privacy_note": "Raw per-user GitHub logins are processed strictly in ephemeral local cache (data/raw/cache/, gitignored) and never persisted to version control.",
-  "ephemeral_cache_sha256": "5712a7fe2297bf74b6a30b3dcf49e64d47b0cfd21cd27241afb28607cec72c70",
-  "repositories_discovered": 31,
-  "repositories_ok": 29,
+  "ephemeral_cache_sha256": "1337d787fdb633715b7b53ccbf7270324738bc500b2fd12a5387e22fb7c1827d",
+  "repositories_discovered": 34,
+  "repositories_ok": 32,
   "repositories_redirected": 1,
   "repositories_not_found": 1,
   "traffic_ok": 0,
@@ -54,6 +54,18 @@
       "contributors_fetched": 3,
       "issues_fetched": 4,
       "releases_fetched": 1
+    },
+    {
+      "declared_full_name": "andres-chirinos/air-quality-lapaz",
+      "resolved_full_name": "andres-chirinos/air-quality-lapaz",
+      "ecosystem_role": "external_bundle",
+      "extraction_status": "ok",
+      "traffic_status": "forbidden_token_scope",
+      "stargazers_fetched": 0,
+      "forks_fetched": 1,
+      "contributors_fetched": 1,
+      "issues_fetched": 1,
+      "releases_fetched": 0
     },
     {
       "declared_full_name": "andres-chirinos/archivo-asamblea",
@@ -176,6 +188,18 @@
       "releases_fetched": 0
     },
     {
+      "declared_full_name": "andres-chirinos/obs-organo-judicial",
+      "resolved_full_name": "andres-chirinos/obs-organo-judicial",
+      "ecosystem_role": "external_bundle",
+      "extraction_status": "ok",
+      "traffic_status": "forbidden_token_scope",
+      "stargazers_fetched": 0,
+      "forks_fetched": 0,
+      "contributors_fetched": 1,
+      "issues_fetched": 2,
+      "releases_fetched": 0
+    },
+    {
       "declared_full_name": "andres-chirinos/obscd",
       "resolved_full_name": "andres-chirinos/obscd",
       "ecosystem_role": "external_bundle",
@@ -185,6 +209,18 @@
       "forks_fetched": 1,
       "contributors_fetched": 1,
       "issues_fetched": 1,
+      "releases_fetched": 0
+    },
+    {
+      "declared_full_name": "andres-chirinos/seprec-data",
+      "resolved_full_name": "andres-chirinos/seprec-data",
+      "ecosystem_role": "external_bundle",
+      "extraction_status": "ok",
+      "traffic_status": "forbidden_token_scope",
+      "stargazers_fetched": 0,
+      "forks_fetched": 0,
+      "contributors_fetched": 1,
+      "issues_fetched": 4,
       "releases_fetched": 0
     },
     {

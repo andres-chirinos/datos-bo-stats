@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-30T14:28:31Z",
+  "checked_at": "2026-12-31T14:40:13Z",
   "concept_id": "classifications/repositorios_datos_bo",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 5652,
-        "profiled_at": "2026-12-30T14:28:31Z",
-        "row_count": 30
+        "byte_size": 6238,
+        "profiled_at": "2026-12-31T14:40:13Z",
+        "row_count": 33
       },
       "target_ref": "classifications/repositorios_datos_bo.csv",
-      "target_sha256": "a06913031c4bebfbe61d7fbeef81b9cab18e6c0c73554a31f6f7f41684f67fc2"
+      "target_sha256": "994a0b640f7afcebe9e1816a11145580cc1c9c1606e6680c1dad06532e420a9c"
     }
   ],
   "evidence_class": "observed_attestation",

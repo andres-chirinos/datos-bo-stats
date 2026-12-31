@@ -47,4 +47,7 @@ metric_date,channel,asset_id,version_or_doi,downloads_without_mirrors,downloads_
 2026-12-29,pypi,datos-bo,0.3.0,1,9,,,,ok
 2026-12-29,pypi,odkn,0.5.0,10,15,,,,ok
 2026-12-29,zenodo,zenodo:22986311,10.5281/zenodo.22986311,19,,19,24,24,ok
+2026-12-30,pypi,datos-bo,0.3.0,0,4,,,,ok
+2026-12-30,pypi,odkn,0.5.0,2,8,,,,ok
 2026-12-30,zenodo,zenodo:22986311,10.5281/zenodo.22986311,19,,19,24,24,ok
+2026-12-31,zenodo,zenodo:22986311,10.5281/zenodo.22986311,19,,19,24,24,ok

@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-30T14:28:31Z",
+  "checked_at": "2026-12-31T14:40:13Z",
   "concept_id": "datasets/engagement_events_daily",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 951,
+        "byte_size": 1020,
         "observed_temporal": {
           "end": "2026-12-07",
           "start": "2024-10-21"
         },
-        "profiled_at": "2026-12-30T14:28:31Z",
-        "row_count": 13
+        "profiled_at": "2026-12-31T14:40:13Z",
+        "row_count": 14
       },
       "target_ref": "datasets/engagement_events_daily.csv",
-      "target_sha256": "c3ff3fc4d91a6e4de965d33f83ee60310fbbf278b275e7ab52b98f15a8fc2919"
+      "target_sha256": "512d57c1c728cdb24540e9321d12c85e8d34e52ff9c1606ad1b6adb3447ac11e"
     }
   ],
   "evidence_class": "observed_attestation",
