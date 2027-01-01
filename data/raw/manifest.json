@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "captured_at": "2026-12-31T14:38:47Z",
-  "snapshot_date": "2026-12-31",
+  "captured_at": "2027-01-01T15:02:24Z",
+  "snapshot_date": "2027-01-01",
   "source_mode": "github_api",
   "datos_bo_ref": "https://github.com/andres-chirinos/datos-bo",
   "privacy_note": "Raw per-user GitHub logins are processed strictly in ephemeral local cache (data/raw/cache/, gitignored) and never persisted to version control.",
-  "ephemeral_cache_sha256": "1337d787fdb633715b7b53ccbf7270324738bc500b2fd12a5387e22fb7c1827d",
+  "ephemeral_cache_sha256": "63ce7c3cc5725071be9281444fd66d586180d035b17fe86528875e5f66841c83",
   "repositories_discovered": 34,
   "repositories_ok": 32,
   "repositories_redirected": 1,
@@ -40,7 +40,7 @@
       "stargazers_fetched": 0,
       "forks_fetched": 0,
       "contributors_fetched": 1,
-      "issues_fetched": 9,
+      "issues_fetched": 10,
       "releases_fetched": 1
     },
     {
@@ -389,7 +389,7 @@
       "forks_fetched": 2,
       "contributors_fetched": 2,
       "issues_fetched": 4,
-      "releases_fetched": 1
+      "releases_fetched": 2
     },
     {
       "declared_full_name": "mauforonda/indicadores_inflacion",

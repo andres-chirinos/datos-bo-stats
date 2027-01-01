@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-31T14:40:13Z",
+  "checked_at": "2027-01-01T15:03:52Z",
   "concept_id": "classifications/repositorios_datos_bo",
   "distributions": [
     {
       "observed_profile": {
         "byte_size": 6238,
-        "profiled_at": "2026-12-31T14:40:13Z",
+        "profiled_at": "2027-01-01T15:03:52Z",
         "row_count": 33
       },
       "target_ref": "classifications/repositorios_datos_bo.csv",

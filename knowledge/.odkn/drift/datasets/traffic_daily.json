@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-31T14:40:13Z",
+  "checked_at": "2027-01-01T15:03:52Z",
   "concept_id": "datasets/traffic_daily",
   "distributions": [
     {
       "observed_profile": {
-        "byte_size": 16254,
-        "profiled_at": "2026-12-31T14:40:13Z",
-        "row_count": 153
+        "byte_size": 19738,
+        "profiled_at": "2027-01-01T15:03:52Z",
+        "row_count": 186
       },
       "target_ref": "datasets/traffic_daily.csv",
-      "target_sha256": "7ed7a0911311d96e860dda81604b5591bf727125fe97c9b9aca043a68207e5b6"
+      "target_sha256": "196c0bc4013d61f7614efabd46c908c4b7e44297aa473e349e865956e1680d46"
     }
   ],
   "evidence_class": "observed_attestation",

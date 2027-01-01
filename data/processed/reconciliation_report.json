@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-31",
-  "captured_at": "2026-12-31T14:38:47Z",
+  "snapshot_date": "2027-01-01",
+  "captured_at": "2027-01-01T15:02:24Z",
   "repositories_discovered": 34,
   "repositories_canonical": 33,
   "crosswalk_entries": 34,
@@ -31,7 +31,7 @@
     ]
   },
   "ecosystem_summary": {
-    "snapshot_date": "2026-12-31",
+    "snapshot_date": "2027-01-01",
     "scope_type": "ecosystem",
     "scope_code": "all",
     "repos_tracked": 34,
@@ -75,26 +75,26 @@
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_identificadores.parquet",
       "rows": 34,
       "columns": 7,
-      "csv_sha256": "a97254ccf5c5d9c4dfac9a08dfcaae56cdd84e87ed44be9b628f382bde619549",
-      "parquet_sha256": "34f034427756a0a3e44da2c9a851df89ebed12efdb8e81157ef35ba02ecdc1cd",
+      "csv_sha256": "34eef90697ea3f389c418d2b5516bfd4edc931cef66a473aad555ce305c92d65",
+      "parquet_sha256": "2b12892895e54fae6cb5012dcfd9f2a8d96632e9e2c00c6384835561cb9cd3fc",
       "parity_verified": true
     },
     "repo_metrics_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/repo_metrics_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/repo_metrics_snapshots.parquet",
-      "rows": 158,
+      "rows": 192,
       "columns": 32,
-      "csv_sha256": "1562df1bcf9653244319830af06acc1e954161efaf20226806ece84cecad0897",
-      "parquet_sha256": "23e3df492164a7427de073cc1d13a0a52e40dec26937a316960250ea9c021361",
+      "csv_sha256": "2a7e86ba0999df8f0e8923e435ad187ea7bece5f88ec20c4b383ec3c0758e7ef",
+      "parquet_sha256": "f6b6ea37e7d9a40628951e44c90e4778d55a98510ade756c8ae1128bb16f20ce",
       "parity_verified": true
     },
     "ecosystem_reach_snapshots.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/ecosystem_reach_snapshots.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/ecosystem_reach_snapshots.parquet",
-      "rows": 45,
+      "rows": 54,
       "columns": 19,
-      "csv_sha256": "7c25b907714e009f0ba36940e5c101a1ed2e0bf8a67078df72e29eda5a258c34",
-      "parquet_sha256": "2ab430e3a7c360b45eb51ecde701a3e4662370f9f3f22c387f7c63c8fa859662",
+      "csv_sha256": "0ab9b1f39ccafd88597e0084e0a16b1ae666217aeb791e5dd709193f50e17d5f",
+      "parquet_sha256": "aeebd2a04b26c2f59a93be32c8e7a1a6b592da36780859eab02d1645bb24ac9e",
       "parity_verified": true
     },
     "engagement_events_daily.csv": {
@@ -109,19 +109,19 @@
     "traffic_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/traffic_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/traffic_daily.parquet",
-      "rows": 153,
+      "rows": 186,
       "columns": 9,
-      "csv_sha256": "7ed7a0911311d96e860dda81604b5591bf727125fe97c9b9aca043a68207e5b6",
-      "parquet_sha256": "bb147458c5c34381c3612a4bfeedc13351405ffc770f4492f3651a2b018c4d32",
+      "csv_sha256": "196c0bc4013d61f7614efabd46c908c4b7e44297aa473e349e865956e1680d46",
+      "parquet_sha256": "65a9ef19c39288e88e275fcd7f4d1980d8055bf2c14ea5c62264d16d30c67609",
       "parity_verified": true
     },
     "external_distributions_daily.csv": {
       "csv_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/knowledge/datasets/external_distributions_daily.csv",
       "parquet_path": "/home/runner/work/datos-bo-stats/datos-bo-stats/data/processed/external_distributions_daily.parquet",
-      "rows": 52,
+      "rows": 55,
       "columns": 10,
-      "csv_sha256": "a65b985be0aa1cdb10ca7628f87c1590e2816cc0e9e41e222efb17984d298b20",
-      "parquet_sha256": "04bbb41e0196706d6d55cd9d8c6335c15880906afa4e7c32520c2c26e1827faf",
+      "csv_sha256": "0a40bdaace460f99e2d13966c7deea59c380dfd87a5af0ee124a45db26f01e0f",
+      "parquet_sha256": "04c603a1cb65f01d5c00f64a59b80ae52d44675043272e875e8a09277f3787d6",
       "parity_verified": true
     }
   }

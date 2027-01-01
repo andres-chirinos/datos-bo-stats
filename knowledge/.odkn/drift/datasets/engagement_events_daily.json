@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T14:40:13Z",
+  "checked_at": "2027-01-01T15:03:52Z",
   "concept_id": "datasets/engagement_events_daily",
   "distributions": [
     {
@@ -9,7 +9,7 @@
           "end": "2026-12-07",
           "start": "2024-10-21"
         },
-        "profiled_at": "2026-12-31T14:40:13Z",
+        "profiled_at": "2027-01-01T15:03:52Z",
         "row_count": 14
       },
       "target_ref": "datasets/engagement_events_daily.csv",
